@@ -50,10 +50,6 @@ app:
         paths:
           - path: "/"
             version: "pr-835"
-      - host: "pr-790-superhero.stg.service.aepps.com"
-        paths:
-          - path: "/"
-            version: "pr-790"
       - host: "pr-837-superhero.stg.service.aepps.com"
         paths:
           - path: "/"
@@ -87,8 +83,6 @@ app:
       gitSha: "02fc0ea36174bb55ca7c81f0a099d35ca3b1face"
     - version: "pr-835"
       gitSha: "349ba7e29986ff413d0f5dd240210a5af90c6cbe"
-    - version: "pr-790"
-      gitSha: "aed8f7809c814e12895d46f42f4075e2a0b9189e"
     - version: "pr-837"
       gitSha: "f8931048c6b207f2abbca137af7c530778a6ef43"
     - version: "pr-838"

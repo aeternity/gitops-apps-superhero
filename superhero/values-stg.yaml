@@ -42,10 +42,6 @@ app:
         paths:
           - path: "/"
             version: "pr-797"
-      - host: "pr-835-superhero.stg.service.aepps.com"
-        paths:
-          - path: "/"
-            version: "pr-835"
       - host: "pr-837-superhero.stg.service.aepps.com"
         paths:
           - path: "/"
@@ -75,8 +71,6 @@ app:
       gitSha: "0263257ba416ea81c8f94befd2ecdd447d275152"
     - version: "pr-797"
       gitSha: "02fc0ea36174bb55ca7c81f0a099d35ca3b1face"
-    - version: "pr-835"
-      gitSha: "349ba7e29986ff413d0f5dd240210a5af90c6cbe"
     - version: "pr-837"
       gitSha: "f8931048c6b207f2abbca137af7c530778a6ef43"
     - version: "pr-838"

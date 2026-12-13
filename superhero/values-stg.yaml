@@ -84,4 +84,4 @@ app:
     - version: "pr-852"
       gitSha: "a6244c211bb4811262279b567272282535eab84c"
     - version: "develop"
-      gitSha: "ef4d9ea6441963818944cbd456cd5b4cc974991f"
+      gitSha: "3e29fccbd63870a23339ff8617ab70f310455dbc"

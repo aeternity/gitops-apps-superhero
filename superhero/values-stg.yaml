@@ -70,10 +70,6 @@ app:
         paths:
           - path: "/"
             version: "pr-860"
-      - host: "pr-861-superhero.stg.service.aepps.com"
-        paths:
-          - path: "/"
-            version: "pr-861"
   versions:
     - version: "pr-759"
       gitSha: "b465c5470465240e54a3081dbfb2a07d92b2f476"
@@ -101,5 +97,3 @@ app:
       gitSha: "88947751021e15ad1ddf1e93736a4375871ed724"
     - version: "pr-860"
       gitSha: "c6032e15613c575b22dd4ac8ee30e26b4e9bd781"
-    - version: "pr-861"
-      gitSha: "7ec2ca87c2a2a0ffaa3e7f2fc9d247dc88e42889"

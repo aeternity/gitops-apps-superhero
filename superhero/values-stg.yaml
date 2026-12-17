@@ -8,7 +8,7 @@ app:
     pullPolicy: "Always"
   podSecurityContext:
     sysctls:
-      - name: net.ipv4.ip_unprivileged_port_start
+      - name: "net.ipv4.ip_unprivileged_port_start"
         value: "0"
   resources:
     limits:
@@ -74,6 +74,10 @@ app:
         paths:
           - path: "/"
             version: "develop"
+      - host: "pr-866-superhero.stg.service.aepps.com"
+        paths:
+          - path: "/"
+            version: "pr-866"
   versions:
     - version: "pr-759"
       gitSha: "b465c5470465240e54a3081dbfb2a07d92b2f476"
@@ -101,3 +105,5 @@ app:
       gitSha: "cfffeadef349d52c25203e2997d7bddd0fe8f98b"
     - version: "develop"
       gitSha: "1646ef31e79e8fb8d367866ec03a887e91696589"
+    - version: "pr-866"
+      gitSha: "66a476fa9d2d11a11cf07c8475a75f6ea6ffa251"

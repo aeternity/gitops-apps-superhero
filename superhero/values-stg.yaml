@@ -94,4 +94,4 @@ app:
     - version: "pr-863"
       gitSha: "e51087e9bca1bc31eb9fcb0dee2be42077804d53"
     - version: "develop"
-      gitSha: "04108eadfc34aa426742763cdb46798e73c378a1"
+      gitSha: "7a23a9ced6337355974d6d4494f82b8d336c57b0"

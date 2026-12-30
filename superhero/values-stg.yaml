@@ -66,10 +66,6 @@ app:
         paths:
           - path: "/"
             version: "pr-863"
-      - host: "develop-superhero.stg.service.aepps.com"
-        paths:
-          - path: "/"
-            version: "develop"
       - host: "pr-906-superhero.stg.service.aepps.com"
         paths:
           - path: "/"
@@ -86,6 +82,10 @@ app:
         paths:
           - path: "/"
             version: "pr-909"
+      - host: "develop-superhero.stg.service.aepps.com"
+        paths:
+          - path: "/"
+            version: "develop"
   versions:
     - version: "pr-759"
       gitSha: "b465c5470465240e54a3081dbfb2a07d92b2f476"
@@ -109,8 +109,6 @@ app:
       gitSha: "c5e2341e15cf8f6d50580ccf57b6a07711074ad9"
     - version: "pr-863"
       gitSha: "e51087e9bca1bc31eb9fcb0dee2be42077804d53"
-    - version: "develop"
-      gitSha: "7a23a9ced6337355974d6d4494f82b8d336c57b0"
     - version: "pr-906"
       gitSha: "ba2089a583377b92499d65cc1310c88abcfcc12d"
     - version: "pr-907"
@@ -119,3 +117,5 @@ app:
       gitSha: "12d47fff54db4313b7f8e4b5f88d6203facbb734"
     - version: "pr-909"
       gitSha: "0a1081280f4569830af8d76ae89a507d64eeb914"
+    - version: "develop"
+      gitSha: "6b764315fec0bef377a7b745bfa026e50688af8e"
